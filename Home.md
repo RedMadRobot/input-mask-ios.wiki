@@ -17,3 +17,6 @@ The Wiki contains documentation related to:
 * [getting started](https://github.com/RedMadRobot/input-mask-ios/wiki/Quick-Start): throw together a simple project in order to get familiar with the basics, given you've already [installed](https://github.com/RedMadRobot/input-mask-ios/blob/master/README.md#installation) the library;
 * [masks](https://github.com/RedMadRobot/input-mask-ios/wiki/0.-Mask): learn about the `Mask` objects;
 * [mask syntax](https://github.com/RedMadRobot/input-mask-ios/wiki/1.-Mask-Syntax): learn how to compose your own patterns;
+* [custom notations](https://github.com/RedMadRobot/input-mask-ios/wiki/1.1-Custom-Notations): learn on some advanced techniques of composing mask patterns;
+* [field listeners](https://github.com/RedMadRobot/input-mask-ios/wiki/2.-Text-Field-Listener): documentation on the text field listener (delegate) classes;
+* [affine masks](https://github.com/RedMadRobot/input-mask-ios/wiki/2.1-Affine-Masks): teach your text field listeners to switch between different formats;
