@@ -21,4 +21,4 @@ The Wiki contains documentation related to:
 * [field listeners](https://github.com/RedMadRobot/input-mask-ios/wiki/2.-Text-Field-Listener): documentation on the text field listener (delegate) classes;
 * [affine masks](https://github.com/RedMadRobot/input-mask-ios/wiki/2.1-Affine-Masks): teach your text field listeners to switch between different formats.
 
-Be sure to check out our list of [complete recipes](https://github.com/RedMadRobot/input-mask-ios/blob/master/Documentation/COOKBOOK.md) before inventing your own a wheel.
+Be sure to check out our list of [complete recipes](https://github.com/RedMadRobot/input-mask-ios/blob/master/Documentation/COOKBOOK.md) before inventing your own wheel.
