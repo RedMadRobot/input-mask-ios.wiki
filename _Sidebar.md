@@ -5,3 +5,4 @@
 * [1.1 Custom Notations](https://github.com/RedMadRobot/input-mask-ios/wiki/1.1-Custom-Notations)
 * [2. Text Field Listener](https://github.com/RedMadRobot/input-mask-ios/wiki/2.-Text-Field-Listener)
 * [2.1 Affine Masks](https://github.com/RedMadRobot/input-mask-ios/wiki/2.1-Affine-Masks)
+* [Cookbook](https://github.com/RedMadRobot/input-mask-ios/blob/master/Documentation/COOKBOOK.md)
