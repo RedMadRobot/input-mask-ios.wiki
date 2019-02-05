@@ -21,7 +21,13 @@ open class ViewController: UIViewController {
 }
 ```
 
-Check that your object has `Primary Mask Format` configured. Prepare for receiving text changed events by assigning your `ViewController` as a `delegate` to `MaskedTextFieldDelegate` object:
+Check that your object's `Primary Mask Format` contains a proper mask pattern:
+
+```
++7 ([000]) [000] [00] [00]
+```
+
+Prepare for receiving text changed events by assigning your `ViewController` as a `delegate` to `MaskedTextFieldDelegate` object:
 
 ![Interface Builder](https://raw.githubusercontent.com/RedMadRobot/input-mask-ios/assets/Assets/ib-step03.png "Interface Builder")
 
