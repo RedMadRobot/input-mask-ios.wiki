@@ -50,4 +50,4 @@ open class ViewController: UIViewController, MaskedTextFieldDelegateListener {
 
 All set. Run.
 
-Sample project is located under under [`Source/Sample`](https://github.com/RedMadRobot/input-mask-ios/tree/master/Source/Sample).
+Sample project is located under the [`Source/Sample`](https://github.com/RedMadRobot/input-mask-ios/tree/master/Source/Sample).
