@@ -1,7 +1,7 @@
 # 📑 Wiki Table of Contents
 
 * For a quick start, scroll down
-* [Syntax](https://github.com/RedMadRobot/input-mask-ios/wiki/1.-Mask-Syntax): learn how to compose your masks
+* [Syntax](https://github.com/RedMadRobot/input-mask-ios/wiki/Mask-Syntax:-Basics): learn how to compose your masks
 * [Text field listeners](https://github.com/RedMadRobot/input-mask-ios/wiki/2.-Text-Field-Listener): learn more about available text field listener (delegate) classes
 * Phones and country codes: more info about the international phone number formats support
 * Tail placeholder: implement a placeholder that is always visible & guides user input
